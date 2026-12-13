@@ -1,0 +1,20 @@
+============================================
+  Eval Result Stats
+  Time: 2026-10-06 00:55:56
+  Model: robotwin_aug10k_8k
+  Model path: /home/user/lingbot_competition/lingbot-vla-v2/output/robotwin_aug10k/checkpoints/global_step_8000/hf_ckpt
+  Tasks: 1
+  Task Config: demo_clean
+  Inference: 1 GPU x 1/GPU = 1 slots
+  Precision: use_bf16=True, use_fp32=False, use_compile=True
+  Result: 0 done, 1 skipped
+  Episodes/task: 30
+============================================
+
+Task                           Time(s)    Done(30)     Success/Total Rate      
+--------------------------------------------------------------------------------
+lift_pot                       40         NO(10/30)    5/10       50.0%     
+--------------------------------------------------------------------------------
+Summary: total 1003s, success 5/10, overall rate 50.0%
+Warning: some tasks did not complete 30 episodes; check logs
+============================================

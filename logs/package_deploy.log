@@ -1,0 +1,10 @@
+DEPLOY   = /home/user/lingbot_competition/lingbot_deploy
+=== 1) 拷贝源码 (排除 .git/__pycache__/output/egg-info) ===
+   done
+=== 2) lingbotvla_cli.yaml (推理向上 3 级读取) ===
+   copied /home/user/lingbot_competition/lingbot-vla-v2/output/robotwin_aug10k/lingbotvla_cli.yaml
+=== 3) 模型权重 ===
+   ckpt: /home/user/lingbot_competition/lingbot_deploy/lingbot-vla-v2/output/robotwin_aug10k/checkpoints/global_step_16000/hf_ckpt (12G)
+=== 4) 把 scripts 放进部署包 ===
+=== 5) 打包 ===
+TAR_DONE Sat Sep 26 08:35:50 PM CST 2026

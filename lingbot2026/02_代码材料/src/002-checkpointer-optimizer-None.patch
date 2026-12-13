@@ -1,0 +1,22 @@
+diff --git a/lingbotvla/checkpoint/checkpointer.py b/lingbotvla/checkpoint/checkpointer.py
+index 970181d..9531eb5 100644
+--- a/lingbotvla/checkpoint/checkpointer.py
++++ b/lingbotvla/checkpoint/checkpointer.py
+@@ -327,7 +327,7 @@ class DistributedCheckpointer(CheckpointerBase):
+                         sync_files=False,
+                     ),
+                 )
+-            if "optimizer" in state:
++            if "optimizer" in state and state["optimizer"] is not None:
+                 optimizer_dir = os.path.join(checkpoint_dir, _OPTIMIZER_DIR)
+                 dcp.async_save(
+                     state_dict={"state": OptimizerState(model=state["model"], optimizer=state["optimizer"])},
+@@ -363,7 +363,7 @@ class DistributedCheckpointer(CheckpointerBase):
+                     state_dict={"state": ModelState(state["ema"])},
+                     storage_writer=storage_writer,
+                 )
+-            if "optimizer" in state:
++            if "optimizer" in state and state["optimizer"] is not None:
+                 optimizer_dir = os.path.join(checkpoint_dir, _OPTIMIZER_DIR)
+                 dcp.save(
+                     state_dict={"state": OptimizerState(model=state["model"], optimizer=state["optimizer"])},

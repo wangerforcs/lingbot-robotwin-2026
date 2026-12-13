@@ -1,0 +1,283 @@
+[2026-10-09 12:39:56] GPU1 free: 76597 MiB (need >=42000 for 3 slots on top of 8k run)
+[2026-10-09 12:39:56] 启动 4k randomized: 50任务×100, 3 slot, 端口9370-9372, bf16+compile
+[2026-10-09 12:39:56] 4k randomized 后台启动 PID=2843539 log=/home/user/lingbot_competition/eval_output/eval_4k_randomized_20261009_123956.log
+[36mSim workdir: /home/user/lingbot_competition/RoboTwin[0m
+[36mSim-side python (RoboTwin): /home/user/miniconda3/envs/RoboTwin/bin/python (Python 3.10.21)[0m
+[36mTasks this run (50): lift_pot hanging_mug stack_bowls_three scan_object handover_block click_bell put_object_cabinet open_microwave stack_blocks_three place_shoe adjust_bottle beat_block_hammer blocks_ranking_rgb blocks_ranking_size click_alarmclock dump_bin_bigbin grab_roller handover_mic move_can_pot move_pillbottle_pad move_playingcard_away place_cans_plasticbox place_container_plate place_dual_shoes place_empty_cup place_fan place_mouse_pad place_object_basket place_object_scale place_object_stand place_phone_stand move_stapler_pad open_laptop pick_diverse_bottles pick_dual_bottles place_a2b_left place_a2b_right place_bread_basket place_bread_skillet place_burger_fries place_can_basket press_stapler rotate_qrcode shake_bottle_horizontally shake_bottle stack_blocks_two stack_bowls_two stamp_seal turn_switch put_bottles_dustbin[0m
+[36mInference config: 1 GPU x 3 servers/GPU = 3 slots[0m
+[36mInference precision: use_bf16=True, use_fp32=False, use_compile=True[0m
+[36mRun directory: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957[0m
+[32m========== Starting inference side: 3 QwenPi servers, ports 9370~9372 ==========[0m
+[33m[inf slot 0] GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/inference_logs/qwenpi_slot0_gpu0_port9370.log[0m
+[33m[inf slot 1] GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/inference_logs/qwenpi_slot1_gpu0_port9371.log[0m
+[33m[inf slot 2] GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/inference_logs/qwenpi_slot2_gpu0_port9372.log[0m
+[32m3 inference servers started, PIDs saved to /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/inference_pids.txt[0m
+[32m========== Starting sim side (queue-scheduled, 3 concurrent slots) ==========[0m
+[33m  [launch] lift_pot -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/lift_pot.log) [attempt 1/3][0m
+[33m  [launch] hanging_mug -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/hanging_mug.log) [attempt 1/3][0m
+[33m  [launch] stack_bowls_three -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stack_bowls_three.log) [attempt 1/3][0m
+[32m  [done] lift_pot slot 0 took 7352s (progress 1/50)[0m
+[33m  [launch] scan_object -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/scan_object.log) [attempt 1/3][0m
+[32m  [done] stack_bowls_three slot 2 took 10526s (progress 2/50)[0m
+[33m  [launch] handover_block -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/handover_block.log) [attempt 1/3][0m
+[32m  [done] hanging_mug slot 1 took 12718s (progress 3/50)[0m
+[33m  [launch] click_bell -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/click_bell.log) [attempt 1/3][0m
+[32m  [done] click_bell slot 1 took 3806s (progress 4/50)[0m
+[33m  [launch] put_object_cabinet -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/put_object_cabinet.log) [attempt 1/3][0m
+[32m  [done] scan_object slot 0 took 9217s (progress 5/50)[0m
+[33m  [launch] open_microwave -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/open_microwave.log) [attempt 1/3][0m
+[32m  [done] handover_block slot 2 took 8516s (progress 6/50)[0m
+[33m  [launch] stack_blocks_three -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stack_blocks_three.log) [attempt 1/3][0m
+[32m  [done] stack_blocks_three slot 2 took 9268s (progress 7/50)[0m
+[33m  [launch] place_shoe -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_shoe.log) [attempt 1/3][0m
+[32m  [done] open_microwave slot 0 took 14756s (progress 8/50)[0m
+[33m  [launch] adjust_bottle -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/adjust_bottle.log) [attempt 1/3][0m
+[32m  [done] place_shoe slot 2 took 3817s (progress 9/50)[0m
+[33m  [launch] beat_block_hammer -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/beat_block_hammer.log) [attempt 1/3][0m
+[32m  [done] adjust_bottle slot 0 took 3891s (progress 10/50)[0m
+[33m  [launch] blocks_ranking_rgb -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/blocks_ranking_rgb.log) [attempt 1/3][0m
+[32m  [done] beat_block_hammer slot 2 took 3175s (progress 11/50)[0m
+[33m  [launch] blocks_ranking_size -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/blocks_ranking_size.log) [attempt 1/3][0m
+[32m  [done] put_object_cabinet slot 1 took 23341s (progress 12/50)[0m
+[33m  [launch] click_alarmclock -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/click_alarmclock.log) [attempt 1/3][0m
+[32m  [done] blocks_ranking_rgb slot 0 took 6806s (progress 13/50)[0m
+[33m  [launch] dump_bin_bigbin -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/dump_bin_bigbin.log) [attempt 1/3][0m
+[32m  [done] click_alarmclock slot 1 took 3491s (progress 14/50)[0m
+[33m  [launch] grab_roller -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/grab_roller.log) [attempt 1/3][0m
+[32m  [done] blocks_ranking_size slot 2 took 9157s (progress 15/50)[0m
+[33m  [launch] handover_mic -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/handover_mic.log) [attempt 1/3][0m
+[32m  [done] grab_roller slot 1 took 1975s (progress 16/50)[0m
+[33m  [launch] move_can_pot -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/move_can_pot.log) [attempt 1/3][0m
+[32m  [done] dump_bin_bigbin slot 0 took 3966s (progress 17/50)[0m
+[33m  [launch] move_pillbottle_pad -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/move_pillbottle_pad.log) [attempt 1/3][0m
+[32m  [done] move_can_pot slot 1 took 6264s (progress 18/50)[0m
+[33m  [launch] move_playingcard_away -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/move_playingcard_away.log) [attempt 1/3][0m
+[32m  [done] move_pillbottle_pad slot 0 took 5667s (progress 19/50)[0m
+[33m  [launch] place_cans_plasticbox -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_cans_plasticbox.log) [attempt 1/3][0m
+[32m  [done] handover_mic slot 2 took 8686s (progress 20/50)[0m
+[33m  [launch] place_container_plate -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_container_plate.log) [attempt 1/3][0m
+[32m  [done] move_playingcard_away slot 1 took 2182s (progress 21/50)[0m
+[33m  [launch] place_dual_shoes -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_dual_shoes.log) [attempt 1/3][0m
+[32m  [done] place_container_plate slot 2 took 2673s (progress 22/50)[0m
+[33m  [launch] place_empty_cup -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_empty_cup.log) [attempt 1/3][0m
+[32m  [done] place_cans_plasticbox slot 0 took 7322s (progress 23/50)[0m
+[33m  [launch] place_fan -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_fan.log) [attempt 1/3][0m
+[32m  [done] place_empty_cup slot 2 took 3159s (progress 24/50)[0m
+[33m  [launch] place_mouse_pad -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_mouse_pad.log) [attempt 1/3][0m
+[32m  [done] place_dual_shoes slot 1 took 5265s (progress 25/50)[0m
+[33m  [launch] place_object_basket -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_object_basket.log) [attempt 1/3][0m
+[32m  [done] place_mouse_pad slot 2 took 3180s (progress 26/50)[0m
+[33m  [launch] place_object_scale -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_object_scale.log) [attempt 1/3][0m
+[32m  [done] place_fan slot 0 took 3596s (progress 27/50)[0m
+[33m  [launch] place_object_stand -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_object_stand.log) [attempt 1/3][0m
+[32m  [done] place_object_scale slot 2 took 3024s (progress 28/50)[0m
+[33m  [launch] place_phone_stand -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_phone_stand.log) [attempt 1/3][0m
+[32m  [done] place_object_stand slot 0 took 2638s (progress 29/50)[0m
+[33m  [launch] move_stapler_pad -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/move_stapler_pad.log) [attempt 1/3][0m
+[31m  [fail] place_phone_stand slot 2 took 65s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] place_phone_stand -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_phone_stand.log) [attempt 2/3][0m
+[31m  [fail] move_stapler_pad slot 0 took 65s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] move_stapler_pad -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/move_stapler_pad.log) [attempt 2/3][0m
+[31m  [fail] place_phone_stand slot 2 took 65s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] place_phone_stand -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_phone_stand.log) [attempt 3/3][0m
+[31m  [fail] move_stapler_pad slot 0 took 65s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] move_stapler_pad -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/move_stapler_pad.log) [attempt 3/3][0m
+[31m  [skip] place_phone_stand failed 3 times, no more retries[0m
+[33m  [launch] open_laptop -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/open_laptop.log) [attempt 1/3][0m
+[31m  [skip] move_stapler_pad failed 3 times, no more retries[0m
+[33m  [launch] pick_diverse_bottles -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/pick_diverse_bottles.log) [attempt 1/3][0m
+[31m  [fail] open_laptop slot 2 took 60s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] open_laptop -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/open_laptop.log) [attempt 2/3][0m
+[31m  [fail] pick_diverse_bottles slot 0 took 90s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] pick_diverse_bottles -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/pick_diverse_bottles.log) [attempt 2/3][0m
+[31m  [fail] open_laptop slot 2 took 65s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] open_laptop -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/open_laptop.log) [attempt 3/3][0m
+[31m  [skip] open_laptop failed 3 times, no more retries[0m
+[33m  [launch] pick_dual_bottles -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/pick_dual_bottles.log) [attempt 1/3][0m
+[31m  [fail] pick_diverse_bottles slot 0 took 90s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] pick_diverse_bottles -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/pick_diverse_bottles.log) [attempt 3/3][0m
+[31m  [fail] pick_dual_bottles slot 2 took 70s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] pick_dual_bottles -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/pick_dual_bottles.log) [attempt 2/3][0m
+[31m  [skip] pick_diverse_bottles failed 3 times, no more retries[0m
+[33m  [launch] place_a2b_left -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_a2b_left.log) [attempt 1/3][0m
+[31m  [fail] pick_dual_bottles slot 2 took 76s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] pick_dual_bottles -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/pick_dual_bottles.log) [attempt 3/3][0m
+[31m  [fail] place_a2b_left slot 0 took 60s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] place_a2b_left -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_a2b_left.log) [attempt 2/3][0m
+[31m  [skip] pick_dual_bottles failed 3 times, no more retries[0m
+[33m  [launch] place_a2b_right -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_a2b_right.log) [attempt 1/3][0m
+[31m  [fail] place_a2b_left slot 0 took 60s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] place_a2b_left -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_a2b_left.log) [attempt 3/3][0m
+[31m  [fail] place_a2b_right slot 2 took 60s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] place_a2b_right -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_a2b_right.log) [attempt 2/3][0m
+[31m  [skip] place_a2b_left failed 3 times, no more retries[0m
+[33m  [launch] place_bread_basket -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_bread_basket.log) [attempt 1/3][0m
+[31m  [fail] place_a2b_right slot 2 took 60s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] place_a2b_right -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_a2b_right.log) [attempt 3/3][0m
+[31m  [fail] place_bread_basket slot 0 took 65s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] place_bread_basket -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_bread_basket.log) [attempt 2/3][0m
+[31m  [skip] place_a2b_right failed 3 times, no more retries[0m
+[33m  [launch] place_bread_skillet -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_bread_skillet.log) [attempt 1/3][0m
+[32m  [done] place_object_basket slot 1 took 6921s (progress 30/50)[0m
+[33m  [launch] place_burger_fries -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_burger_fries.log) [attempt 1/3][0m
+[31m  [fail] place_bread_basket slot 0 took 66s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] place_bread_basket -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_bread_basket.log) [attempt 3/3][0m
+[31m  [fail] place_bread_skillet slot 2 took 66s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] place_bread_skillet -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_bread_skillet.log) [attempt 2/3][0m
+[31m  [fail] place_burger_fries slot 1 took 61s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] place_burger_fries -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_burger_fries.log) [attempt 2/3][0m
+[31m  [skip] place_bread_basket failed 3 times, no more retries[0m
+[33m  [launch] place_can_basket -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_can_basket.log) [attempt 1/3][0m
+[31m  [fail] place_bread_skillet slot 2 took 65s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] place_bread_skillet -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_bread_skillet.log) [attempt 3/3][0m
+[31m  [fail] place_burger_fries slot 1 took 65s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] place_burger_fries -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_burger_fries.log) [attempt 3/3][0m
+[31m  [fail] place_can_basket slot 0 took 75s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] place_can_basket -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_can_basket.log) [attempt 2/3][0m
+[31m  [skip] place_bread_skillet failed 3 times, no more retries[0m
+[33m  [launch] press_stapler -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/press_stapler.log) [attempt 1/3][0m
+[31m  [skip] place_burger_fries failed 3 times, no more retries[0m
+[33m  [launch] rotate_qrcode -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/rotate_qrcode.log) [attempt 1/3][0m
+[31m  [fail] place_can_basket slot 0 took 80s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] place_can_basket -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/place_can_basket.log) [attempt 3/3][0m
+[31m  [fail] rotate_qrcode slot 1 took 55s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] rotate_qrcode -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/rotate_qrcode.log) [attempt 2/3][0m
+[31m  [fail] press_stapler slot 2 took 65s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] press_stapler -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/press_stapler.log) [attempt 2/3][0m
+[31m  [fail] rotate_qrcode slot 1 took 56s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] rotate_qrcode -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/rotate_qrcode.log) [attempt 3/3][0m
+[31m  [fail] press_stapler slot 2 took 56s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] press_stapler -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/press_stapler.log) [attempt 3/3][0m
+[31m  [skip] place_can_basket failed 3 times, no more retries[0m
+[33m  [launch] shake_bottle_horizontally -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/shake_bottle_horizontally.log) [attempt 1/3][0m
+[31m  [skip] rotate_qrcode failed 3 times, no more retries[0m
+[33m  [launch] shake_bottle -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/shake_bottle.log) [attempt 1/3][0m
+[31m  [skip] press_stapler failed 3 times, no more retries[0m
+[33m  [launch] stack_blocks_two -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stack_blocks_two.log) [attempt 1/3][0m
+[31m  [fail] shake_bottle_horizontally slot 0 took 60s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] shake_bottle_horizontally -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/shake_bottle_horizontally.log) [attempt 2/3][0m
+[31m  [fail] shake_bottle slot 1 took 60s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] shake_bottle -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/shake_bottle.log) [attempt 2/3][0m
+[31m  [fail] stack_blocks_two slot 2 took 60s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] stack_blocks_two -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stack_blocks_two.log) [attempt 2/3][0m
+[31m  [fail] shake_bottle_horizontally slot 0 took 60s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] shake_bottle_horizontally -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/shake_bottle_horizontally.log) [attempt 3/3][0m
+[31m  [fail] shake_bottle slot 1 took 60s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] shake_bottle -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/shake_bottle.log) [attempt 3/3][0m
+[31m  [fail] stack_blocks_two slot 2 took 60s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] stack_blocks_two -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stack_blocks_two.log) [attempt 3/3][0m
+[31m  [skip] shake_bottle_horizontally failed 3 times, no more retries[0m
+[33m  [launch] stack_bowls_two -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stack_bowls_two.log) [attempt 1/3][0m
+[31m  [skip] shake_bottle failed 3 times, no more retries[0m
+[33m  [launch] stamp_seal -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stamp_seal.log) [attempt 1/3][0m
+[31m  [skip] stack_blocks_two failed 3 times, no more retries[0m
+[33m  [launch] turn_switch -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/turn_switch.log) [attempt 1/3][0m
+[31m  [fail] stack_bowls_two slot 0 took 65s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] stack_bowls_two -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stack_bowls_two.log) [attempt 2/3][0m
+[31m  [fail] stamp_seal slot 1 took 66s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] stamp_seal -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stamp_seal.log) [attempt 2/3][0m
+[31m  [fail] turn_switch slot 2 took 61s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] turn_switch -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/turn_switch.log) [attempt 2/3][0m
+[31m  [fail] stack_bowls_two slot 0 took 61s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] stack_bowls_two -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stack_bowls_two.log) [attempt 3/3][0m
+[31m  [fail] turn_switch slot 2 took 60s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] turn_switch -> slot 2 (GPU: 0, PORT: 9372, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/turn_switch.log) [attempt 3/3][0m
+[31m  [fail] stamp_seal slot 1 took 65s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] stamp_seal -> slot 1 (GPU: 0, PORT: 9371, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/stamp_seal.log) [attempt 3/3][0m
+[31m  [skip] stack_bowls_two failed 3 times, no more retries[0m
+[33m  [launch] put_bottles_dustbin -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/put_bottles_dustbin.log) [attempt 1/3][0m
+[31m  [skip] turn_switch failed 3 times, no more retries[0m
+[36m  [release] slot 2 inference server (PID: 2843834) stopped, remaining: 2[0m
+[31m  [skip] stamp_seal failed 3 times, no more retries[0m
+[36m  [release] slot 1 inference server (PID: 2843827) stopped, remaining: 1[0m
+[31m  [fail] put_bottles_dustbin slot 0 took 70s exit=1, retrying on this slot (1/3)[0m
+[33m  [launch] put_bottles_dustbin -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/put_bottles_dustbin.log) [attempt 2/3][0m
+[31m  [fail] put_bottles_dustbin slot 0 took 70s exit=1, retrying on this slot (2/3)[0m
+[33m  [launch] put_bottles_dustbin -> slot 0 (GPU: 0, PORT: 9370, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/put_bottles_dustbin.log) [attempt 3/3][0m
+[31m  [skip] put_bottles_dustbin failed 3 times, no more retries[0m
+[36m  [release] slot 0 inference server (PID: 2843821) stopped, remaining: 0[0m
+[31m========== Sim finished: 30 done, 20 skipped, total 66872s ==========[0m
+[36mGenerating stats file: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/stats.txt[0m
+============================================
+  Eval Result Stats
+  Time: 2026-10-10 07:14:30
+  Model: baseline_finetune_lr5e4_wandb_4k
+  Model path: /data/local/lingbot/baseline_finetune_lr5e4_wandb/checkpoints/global_step_4000/hf_ckpt
+  Tasks: 50
+  Task Config: demo_randomized
+  Inference: 1 GPU x 3/GPU = 3 slots
+  Precision: use_bf16=True, use_fp32=False, use_compile=True
+  Result: 30 done, 20 skipped
+  Episodes/task: 100
+============================================
+
+Task                           Time(s)    Done(100)    Success/Total Rate      
+--------------------------------------------------------------------------------
+lift_pot                       7352       YES          5/100      5.0%      
+stack_bowls_three              10526      YES          49/100     49.0%     
+hanging_mug                    12718      YES          18/100     18.0%     
+click_bell                     3806       YES          26/100     26.0%     
+scan_object                    9217       YES          41/100     41.0%     
+handover_block                 8516       YES          18/100     18.0%     
+stack_blocks_three             9268       YES          51/100     51.0%     
+open_microwave                 14756      YES          13/100     13.0%     
+place_shoe                     3817       YES          65/100     65.0%     
+adjust_bottle                  3891       YES          81/100     81.0%     
+beat_block_hammer              3175       YES          46/100     46.0%     
+put_object_cabinet             23341      YES          29/100     29.0%     
+blocks_ranking_rgb             6806       YES          79/100     79.0%     
+click_alarmclock               3491       YES          21/100     21.0%     
+blocks_ranking_size            9157       YES          25/100     25.0%     
+grab_roller                    1975       YES          89/100     89.0%     
+dump_bin_bigbin                3966       YES          65/100     65.0%     
+move_can_pot                   6264       YES          10/100     10.0%     
+move_pillbottle_pad            5667       YES          38/100     38.0%     
+handover_mic                   8686       YES          18/100     18.0%     
+move_playingcard_away          2182       YES          84/100     84.0%     
+place_container_plate          2673       YES          78/100     78.0%     
+place_cans_plasticbox          7322       YES          67/100     67.0%     
+place_empty_cup                3159       YES          64/100     64.0%     
+place_dual_shoes               5265       YES          41/100     41.0%     
+place_mouse_pad                3180       YES          23/100     23.0%     
+place_fan                      3596       YES          24/100     24.0%     
+place_object_scale             3024       YES          49/100     49.0%     
+place_object_stand             2638       YES          65/100     65.0%     
+place_phone_stand              61         NO(0/100)    -          -         
+move_stapler_pad               66         NO(0/100)    -          -         
+open_laptop                    60         NO(0/100)    -          -         
+pick_diverse_bottles           91         NO(0/100)    -          -         
+pick_dual_bottles              70         NO(0/100)    -          -         
+place_a2b_left                 60         NO(0/100)    -          -         
+place_a2b_right                60         NO(0/100)    -          -         
+place_object_basket            6921       YES          60/100     60.0%     
+place_bread_basket             65         NO(0/100)    -          -         
+place_bread_skillet            65         NO(0/100)    -          -         
+place_burger_fries             65         NO(0/100)    -          -         
+place_can_basket               81         NO(0/100)    -          -         
+rotate_qrcode                  55         NO(0/100)    -          -         
+press_stapler                  55         NO(0/100)    -          -         
+shake_bottle_horizontally      60         NO(0/100)    -          -         
+shake_bottle                   60         NO(0/100)    -          -         
+stack_blocks_two               60         NO(0/100)    -          -         
+stack_bowls_two                60         NO(0/100)    -          -         
+turn_switch                    55         NO(0/100)    -          -         
+stamp_seal                     65         NO(0/100)    -          -         
+put_bottles_dustbin            71         NO(0/100)    -          -         
+--------------------------------------------------------------------------------
+Summary: total 66872s, success 1342/3000, overall rate 44.7%
+Warning: some tasks did not complete 100 episodes; check logs
+============================================
+[36m========== Stopping remaining inference servers ==========[0m
+[32mAll inference servers stopped[0m
+
+[32m========== All done ==========[0m
+Run dir: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957
+Stats file: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/stats.txt
+Inference logs: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/inference_logs/
+Sim logs: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_logs/
+Eval results & videos: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_results/
+Inference PIDs: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/inference_pids.txt (stopped)
+Sim PIDs: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_randomized_20261009_123957/eval_pids.txt
+
+[33m=== Cleaning up all child processes ===[0m
+[33m=== Cleanup done ===[0m

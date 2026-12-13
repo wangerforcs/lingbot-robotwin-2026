@@ -1,0 +1,20 @@
+============================================
+  Eval Result Stats
+  Time: 2026-10-06 00:36:42
+  Model: nopause_noolt_lr2e4_wandb_8k
+  Model path: /data/local/lingbot/nopause_noolt_lr2e4_wandb/checkpoints/global_step_8000/hf_ckpt
+  Tasks: 1
+  Task Config: demo_clean
+  Inference: 1 GPU x 1/GPU = 1 slots
+  Precision: use_bf16=True, use_fp32=False, use_compile=True
+  Result: 1 done, 0 skipped
+  Episodes/task: 30
+============================================
+
+Task                           Time(s)    Done(30)     Success/Total Rate      
+--------------------------------------------------------------------------------
+lift_pot                       1690       YES          5/30       16.7%     
+--------------------------------------------------------------------------------
+Summary: total 1695s, success 5/30, overall rate 16.7%
+All tasks fully executed 30 episodes
+============================================

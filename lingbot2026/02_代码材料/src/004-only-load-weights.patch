@@ -1,0 +1,15 @@
+diff --git a/lingbotvla/utils/arguments.py b/lingbotvla/utils/arguments.py
+index 4b8c495..d24003b 100644
+--- a/lingbotvla/utils/arguments.py
++++ b/lingbotvla/utils/arguments.py
+@@ -475,6 +475,10 @@ class TrainingArguments:
+         default=None,
+         metadata={"help": "Path to bytecheckpoint checkpoint to resume from."},
+     )
++    only_load_weights: bool = field(
++        default=False,
++        metadata={"help": "Load only model weights from checkpoint (ignore global_step / scheduler / dataloader / rng). For fine-tuning/transfer from a pretrained ckpt with a fresh scheduler."},
++    )
+     save_steps: int = field(
+         default=0,
+         metadata={"help": "Number of steps between two checkpoint saves."},

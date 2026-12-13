@@ -1,0 +1,50 @@
+[2026-10-10 13:58:19] 剩余任务 20/50: move_stapler_pad open_laptop pick_diverse_bottles pick_dual_bottles place_a2b_left place_a2b_right place_bread_basket place_bread_skillet place_burger_fries place_can_basket place_phone_stand press_stapler put_bottles_dustbin rotate_qrcode shake_bottle shake_bottle_horizontally stack_blocks_two stack_bowls_two stamp_seal turn_switch
+[2026-10-10 13:58:19] GPU1 free: 143156 MiB
+[2026-10-10 13:58:19] inf slot 0 port 9370 PID=126855
+[2026-10-10 13:58:19] inf slot 1 port 9371 PID=126859
+[2026-10-10 13:58:20] inf slot 2 port 9372 PID=126867
+[2026-10-10 13:58:20] inf slot 3 port 9373 PID=126875
+[2026-10-10 13:58:20] waiting for servers to be ready...
+[2026-10-10 14:02:20] all 4 servers ready
+[2026-10-10 14:02:20]   [launch] move_stapler_pad -> slot 0 (port 9370) PID=134047
+[2026-10-10 14:02:20]   [launch] open_laptop -> slot 1 (port 9371) PID=134053
+[2026-10-10 14:02:20]   [launch] pick_diverse_bottles -> slot 2 (port 9372) PID=134061
+[2026-10-10 14:02:20]   [launch] pick_dual_bottles -> slot 3 (port 9373) PID=134071
+[2026-10-10 15:09:21]   [done] move_stapler_pad (1/20)
+[2026-10-10 15:09:21]   [launch] place_a2b_left -> slot 0 (port 9370) PID=286200
+[2026-10-10 15:32:21]   [done] pick_dual_bottles (2/20)
+[2026-10-10 15:32:21]   [launch] place_a2b_right -> slot 3 (port 9373) PID=333280
+[2026-10-10 15:34:21]   [done] open_laptop (3/20)
+[2026-10-10 15:34:21]   [launch] place_bread_basket -> slot 1 (port 9371) PID=338611
+[2026-10-10 15:48:22]   [done] pick_diverse_bottles (4/20)
+[2026-10-10 15:48:22]   [launch] place_bread_skillet -> slot 2 (port 9372) PID=365592
+[2026-10-10 16:14:22]   [done] place_a2b_left (5/20)
+[2026-10-10 16:14:22]   [launch] place_burger_fries -> slot 0 (port 9370) PID=416630
+[2026-10-10 16:37:22]   [done] place_a2b_right (6/20)
+[2026-10-10 16:37:22]   [launch] place_can_basket -> slot 3 (port 9373) PID=463786
+[2026-10-10 17:01:53]   [done] place_bread_basket (7/20)
+[2026-10-10 17:01:53]   [launch] place_phone_stand -> slot 1 (port 9371) PID=509718
+[2026-10-10 17:17:53]   [done] place_bread_skillet (8/20)
+[2026-10-10 17:17:53]   [launch] press_stapler -> slot 2 (port 9372) PID=540474
+[2026-10-10 17:24:53]   [done] place_burger_fries (9/20)
+[2026-10-10 17:24:53]   [launch] put_bottles_dustbin -> slot 0 (port 9370) PID=555311
+[2026-10-10 18:00:24]   [done] place_phone_stand (10/20)
+[2026-10-10 18:00:24]   [launch] rotate_qrcode -> slot 1 (port 9371) PID=619555
+[2026-10-10 18:04:24]   [done] press_stapler (11/20)
+[2026-10-10 18:04:24]   [launch] shake_bottle -> slot 2 (port 9372) PID=627662
+[2026-10-10 18:58:55]   [done] rotate_qrcode (12/20)
+[2026-10-10 18:58:55]   [launch] shake_bottle_horizontally -> slot 1 (port 9371) PID=709692
+[2026-10-10 18:59:25]   [done] shake_bottle (13/20)
+[2026-10-10 18:59:25]   [launch] stack_blocks_two -> slot 2 (port 9372) PID=711335
+[2026-10-10 19:53:56]   [done] shake_bottle_horizontally (14/20)
+[2026-10-10 19:53:56]   [launch] stack_bowls_two -> slot 1 (port 9371) PID=770628
+[2026-10-10 19:53:56]   [done] place_can_basket (15/20)
+[2026-10-10 19:53:56]   [launch] stamp_seal -> slot 3 (port 9373) PID=770639
+[2026-10-10 20:07:56]   [done] stack_blocks_two (16/20)
+[2026-10-10 20:07:56]   [launch] turn_switch -> slot 2 (port 9372) PID=787322
+[2026-10-10 21:00:27]   [done] stamp_seal (17/20)
+[2026-10-10 21:04:27]   [done] turn_switch (18/20)
+[2026-10-10 21:22:27]   [done] put_bottles_dustbin (19/20)
+[2026-10-10 21:29:27]   [done] stack_bowls_two (20/20)
+[2026-10-10 21:29:57] resume finished: 20 done, 0 skipped, 20 total
+[2026-10-10 21:29:57] shutting down inference servers...

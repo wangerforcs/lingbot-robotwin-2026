@@ -1,0 +1,102 @@
+diff --git a/lingbotvla/checkpoint/checkpointer.py b/lingbotvla/checkpoint/checkpointer.py
+index 970181d..9531eb5 100644
+--- a/lingbotvla/checkpoint/checkpointer.py
++++ b/lingbotvla/checkpoint/checkpointer.py
+@@ -327,7 +327,7 @@ class DistributedCheckpointer(CheckpointerBase):
+                         sync_files=False,
+                     ),
+                 )
+-            if "optimizer" in state:
++            if "optimizer" in state and state["optimizer"] is not None:
+                 optimizer_dir = os.path.join(checkpoint_dir, _OPTIMIZER_DIR)
+                 dcp.async_save(
+                     state_dict={"state": OptimizerState(model=state["model"], optimizer=state["optimizer"])},
+@@ -363,7 +363,7 @@ class DistributedCheckpointer(CheckpointerBase):
+                     state_dict={"state": ModelState(state["ema"])},
+                     storage_writer=storage_writer,
+                 )
+-            if "optimizer" in state:
++            if "optimizer" in state and state["optimizer"] is not None:
+                 optimizer_dir = os.path.join(checkpoint_dir, _OPTIMIZER_DIR)
+                 dcp.save(
+                     state_dict={"state": OptimizerState(model=state["model"], optimizer=state["optimizer"])},
+diff --git a/lingbotvla/optim/muon.py b/lingbotvla/optim/muon.py
+index 2b307c5..fbda810 100644
+--- a/lingbotvla/optim/muon.py
++++ b/lingbotvla/optim/muon.py
+@@ -82,7 +82,7 @@ def batched_newton_schulz(
+     ns_coefficients: Tuple[float, float, float] = DEFAULT_NS_COEFFICIENTS,
+     ns_steps: int = DEFAULT_NS_STEPS,
+     eps: float = EPS,
+-    compute_dtype: torch.dtype = torch.bfloat16,
++    compute_dtype: torch.dtype = torch.float32,
+ ) -> Tensor:
+     """Run quintic Newton-Schulz on each trailing ``[M, K]`` matrix."""
+     if ns_steps >= 100:
+diff --git a/lingbotvla/utils/arguments.py b/lingbotvla/utils/arguments.py
+index 4b8c495..d24003b 100644
+--- a/lingbotvla/utils/arguments.py
++++ b/lingbotvla/utils/arguments.py
+@@ -475,6 +475,10 @@ class TrainingArguments:
+         default=None,
+         metadata={"help": "Path to bytecheckpoint checkpoint to resume from."},
+     )
++    only_load_weights: bool = field(
++        default=False,
++        metadata={"help": "Load only model weights from checkpoint (ignore global_step / scheduler / dataloader / rng). For fine-tuning/transfer from a pretrained ckpt with a fresh scheduler."},
++    )
+     save_steps: int = field(
+         default=0,
+         metadata={"help": "Number of steps between two checkpoint saves."},
+diff --git a/tasks/vla/train_lingbotvla.py b/tasks/vla/train_lingbotvla.py
+index a4427fe..ba5bbfc 100644
+--- a/tasks/vla/train_lingbotvla.py
++++ b/tasks/vla/train_lingbotvla.py
+@@ -660,11 +660,15 @@ def main():
+                 global_step = state["extra_state"]["global_step"]
+                 start_epoch = global_step // args.train.train_steps
+                 start_step = global_step % args.train.train_steps
+-                lr_scheduler.load_state_dict(state["extra_state"]["lr_scheduler"])
+-                if start_step > 0 and args.train.resume_dataloader_state:
+-                    train_dataloader.load_state_dict(state["extra_state"]["train_dataloader"])
+-                environ_meter.load_state_dict(state["extra_state"]["environ_meter"])
+-                torch.set_rng_state(state["extra_state"]["torch_rng_state"])
++                if not getattr(args.train, 'only_load_weights', False):
++                    lr_scheduler.load_state_dict(state["extra_state"]["lr_scheduler"])
++                    if start_step > 0 and args.train.resume_dataloader_state:
++                        train_dataloader.load_state_dict(state["extra_state"]["train_dataloader"])
++                    environ_meter.load_state_dict(state["extra_state"]["environ_meter"])
++                    torch.set_rng_state(state["extra_state"]["torch_rng_state"])
++                else:
++                    # Only-load-weights: keep fresh scheduler/dataloader and start from step 0.
++                    global_step, start_epoch, start_step = 0, 0, 0
+                 if start_step == 0:  # resume at the end of epoch
+                     iter(train_dataloader)  # clear resume state and prefetch data
+                 dist.barrier()
+@@ -1091,7 +1095,7 @@ def main():
+                 state = {
+                     "model": model,
+                     "ema": None,
+-                    "optimizer": optimizer,
++                    "optimizer": None,  # skip optimizer state to save disk; resume loses momentum
+                     "extra_state": {
+                         "global_step": global_step,
+                         "lr_scheduler": lr_scheduler.state_dict(),
+@@ -1132,7 +1136,7 @@ def main():
+                 state = {
+                     "model": model,
+                     "ema": None,
+-                    "optimizer": optimizer,
++                    "optimizer": None,  # skip optimizer state to save disk; resume loses momentum
+                     "extra_state": {
+                         "global_step": global_step,
+                         "lr_scheduler": lr_scheduler.state_dict(),
+@@ -1158,7 +1162,7 @@ def main():
+             state = {
+                 "model": model,
+                 "ema": None,
+-                "optimizer": optimizer,
++                "optimizer": None,  # skip optimizer state to save disk; resume loses momentum
+                 "extra_state": {
+                     "global_step": global_step,
+                     "lr_scheduler": lr_scheduler.state_dict(),

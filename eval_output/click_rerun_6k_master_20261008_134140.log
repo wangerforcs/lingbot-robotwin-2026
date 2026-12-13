@@ -1,0 +1,12 @@
+GPU1 free: 83513 MiB (need 50000)
+RUN_DIR=/home/user/lingbot_competition/eval_output/click_rerun_6k_demo_clean_20261008_134140
+server port=9360 pid=4140651
+server port=9361 pid=4140652
+waiting for servers to listen...
+both servers up
+client task=click_bell port=9360 pid=4142882
+client task=click_alarmclock port=9361 pid=4142883
+waiting for results (poll every 30s, timeout 6h)...
+== results ==
+click_bell: 0.13
+click_alarmclock: 0.58

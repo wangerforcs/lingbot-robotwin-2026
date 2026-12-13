@@ -1,0 +1,18 @@
+[2026-10-07 21:03:23] step_4000 ckpt 存在: /data/local/lingbot/baseline_finetune_lr5e4_wandb/checkpoints/global_step_4000/hf_ckpt
+[2026-10-07 21:03:23] 启动 4k 评测: 50 任务, 1 GPU x 2 slot, 100 次/任务, clean
+[2026-10-07 21:03:23] 4k 评测后台启动完成，PID=2345269。
+[36mSim workdir: /home/user/lingbot_competition/RoboTwin[0m
+[2026-10-07 21:03:23] 评测日志: /home/user/lingbot_competition/eval_output/eval_4000_20261007_210323.log
+[2026-10-07 21:03:23] done.
+[36mSim-side python (RoboTwin): /home/user/miniconda3/envs/RoboTwin/bin/python (Python 3.10.21)[0m
+[36mTasks this run (50): lift_pot hanging_mug stack_bowls_three scan_object handover_block click_bell put_object_cabinet open_microwave stack_blocks_three place_shoe adjust_bottle beat_block_hammer blocks_ranking_rgb blocks_ranking_size click_alarmclock dump_bin_bigbin grab_roller handover_mic move_can_pot move_pillbottle_pad move_playingcard_away place_cans_plasticbox place_container_plate place_dual_shoes place_empty_cup place_fan place_mouse_pad place_object_basket place_object_scale place_object_stand place_phone_stand move_stapler_pad open_laptop pick_diverse_bottles pick_dual_bottles place_a2b_left place_a2b_right place_bread_basket place_bread_skillet place_burger_fries place_can_basket press_stapler rotate_qrcode shake_bottle_horizontally shake_bottle stack_blocks_two stack_bowls_two stamp_seal turn_switch put_bottles_dustbin[0m
+[36mInference config: 1 GPU x 2 servers/GPU = 2 slots[0m
+[36mInference precision: use_bf16=True, use_fp32=False, use_compile=True[0m
+[36mRun directory: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_clean_20261007_210324[0m
+[32m========== Starting inference side: 2 QwenPi servers, ports 9330~9331 ==========[0m
+[33m[inf slot 0] GPU: 0, PORT: 9330, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_clean_20261007_210324/inference_logs/qwenpi_slot0_gpu0_port9330.log[0m
+[33m[inf slot 1] GPU: 0, PORT: 9331, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_clean_20261007_210324/inference_logs/qwenpi_slot1_gpu0_port9331.log[0m
+[32m2 inference servers started, PIDs saved to /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_clean_20261007_210324/inference_pids.txt[0m
+[32m========== Starting sim side (queue-scheduled, 2 concurrent slots) ==========[0m
+[33m  [launch] lift_pot -> slot 0 (GPU: 0, PORT: 9330, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_clean_20261007_210324/eval_logs/lift_pot.log) [attempt 1/3][0m
+[33m  [launch] hanging_mug -> slot 1 (GPU: 0, PORT: 9331, Log: /home/user/lingbot_competition/eval_output/baseline_finetune_lr5e4_wandb_4k_demo_clean_20261007_210324/eval_logs/hanging_mug.log) [attempt 1/3][0m

@@ -1,0 +1,69 @@
+============================================
+  Eval Result Stats
+  Time: 2026-10-08 17:04:18
+  Model: baseline_finetune_lr5e4_wandb_6k
+  Model path: /data/local/lingbot/baseline_finetune_lr5e4_wandb/checkpoints/global_step_6000/hf_ckpt
+  Tasks: 50
+  Task Config: demo_clean
+  Inference: 1 GPU x 4/GPU = 4 slots
+  Precision: use_bf16=True, use_fp32=False, use_compile=True
+  Result: 50 done, 0 skipped
+  Episodes/task: 100
+============================================
+
+Task                           Time(s)    Done(100)    Success/Total Rate      
+--------------------------------------------------------------------------------
+lift_pot                       4133       YES          94/100     94.0%     
+scan_object                    7528       YES          67/100     67.0%     
+stack_bowls_three              8295       YES          70/100     70.0%     
+hanging_mug                    8977       YES          32/100     32.0%     
+handover_block                 5140       YES          72/100     72.0%     
+click_bell                     3079       YES          18/100     18.0%     
+place_shoe                     2417       YES          83/100     83.0%     
+stack_blocks_three             5892       YES          77/100     77.0%     
+adjust_bottle                  2919       YES          100/100    100.0%    
+beat_block_hammer              1711       YES          94/100     94.0%     
+open_microwave                 9002       YES          70/100     70.0%     
+put_object_cabinet             11419      YES          43/100     43.0%     
+click_alarmclock               2628       YES          59/100     59.0%     
+blocks_ranking_rgb             6013       YES          83/100     83.0%     
+grab_roller                    1870       YES          100/100    100.0%    
+dump_bin_bigbin                3661       YES          94/100     94.0%     
+blocks_ranking_size            8049       YES          52/100     52.0%     
+move_playingcard_away          1885       YES          100/100    100.0%    
+handover_mic                   7643       YES          94/100     94.0%     
+move_can_pot                   7523       YES          80/100     80.0%     
+move_pillbottle_pad            6755       YES          90/100     90.0%     
+place_container_plate          1996       YES          100/100    100.0%    
+place_empty_cup                2348       YES          95/100     95.0%     
+place_dual_shoes               4689       YES          89/100     89.0%     
+place_fan                      3546       YES          49/100     49.0%     
+place_cans_plasticbox          8426       YES          93/100     93.0%     
+place_mouse_pad                2908       YES          43/100     43.0%     
+place_object_stand             2227       YES          95/100     95.0%     
+place_object_scale             2487       YES          85/100     85.0%     
+place_phone_stand              2558       YES          74/100     74.0%     
+place_object_basket            6144       YES          82/100     82.0%     
+move_stapler_pad               3510       YES          21/100     21.0%     
+open_laptop                    3711       YES          88/100     88.0%     
+pick_diverse_bottles           6174       YES          75/100     75.0%     
+place_a2b_left                 3476       YES          56/100     56.0%     
+place_a2b_right                3486       YES          56/100     56.0%     
+pick_dual_bottles              5276       YES          86/100     86.0%     
+place_bread_basket             4067       YES          85/100     85.0%     
+place_bread_skillet            4313       YES          82/100     82.0%     
+place_burger_fries             3977       YES          92/100     92.0%     
+press_stapler                  1876       YES          95/100     95.0%     
+rotate_qrcode                  2402       YES          84/100     84.0%     
+shake_bottle_horizontally      3456       YES          99/100     99.0%     
+shake_bottle                   3345       YES          100/100    100.0%    
+stack_blocks_two               3802       YES          95/100     95.0%     
+place_can_basket               9850       YES          74/100     74.0%     
+stack_bowls_two                4203       YES          94/100     94.0%     
+stamp_seal                     3847       YES          38/100     38.0%     
+turn_switch                    2999       YES          50/100     50.0%     
+put_bottles_dustbin            14520      YES          56/100     56.0%     
+--------------------------------------------------------------------------------
+Summary: total 70484s, success 3803/5000, overall rate 76.1%
+All tasks fully executed 100 episodes
+============================================

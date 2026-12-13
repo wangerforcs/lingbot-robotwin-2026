@@ -1,0 +1,81 @@
+
+================================================================
+  [attempt 1/3] 2026-09-19 09:38:48
+  task=lift_pot  slot=0  gpu=0  port=9330
+================================================================
+============= Config =============
+
+[95mMessy Table:[0m False
+[95mRandom Background:[0m False
+[95mRandom Light:[0m False
+[95mRandom Table Height:[0m 0
+[95mRandom Head Camera Distance:[0m 0
+[94mHead Camera Config:[0m D435, True
+[94mWrist Camera Config:[0m D435, True
+[94mEmbodiment Config:[0m aloha-agilex
+
+==================================
+Traceback (most recent call last):
+  File "/home/user/lingbot_competition/RoboTwin/script/eval_policy_client_lingbotvla.py", line 437, in <module>
+    main(usr_args)
+  File "/home/user/lingbot_competition/RoboTwin/script/eval_policy_client_lingbotvla.py", line 175, in main
+    from script.deploy.websocket_client_policy import WebsocketClientPolicy
+  File "/home/user/lingbot_competition/RoboTwin/./script/deploy/websocket_client_policy.py", line 8, in <module>
+    from .msgpack_numpy import Packer, unpackb
+  File "/home/user/lingbot_competition/RoboTwin/./script/deploy/msgpack_numpy.py", line 17, in <module>
+    import msgpack
+ModuleNotFoundError: No module named 'msgpack'
+
+================================================================
+  [attempt 2/3] 2026-09-19 09:38:58
+  task=lift_pot  slot=0  gpu=0  port=9330
+================================================================
+============= Config =============
+
+[95mMessy Table:[0m False
+[95mRandom Background:[0m False
+[95mRandom Light:[0m False
+[95mRandom Table Height:[0m 0
+[95mRandom Head Camera Distance:[0m 0
+[94mHead Camera Config:[0m D435, True
+[94mWrist Camera Config:[0m D435, True
+[94mEmbodiment Config:[0m aloha-agilex
+
+==================================
+Traceback (most recent call last):
+  File "/home/user/lingbot_competition/RoboTwin/script/eval_policy_client_lingbotvla.py", line 437, in <module>
+    main(usr_args)
+  File "/home/user/lingbot_competition/RoboTwin/script/eval_policy_client_lingbotvla.py", line 175, in main
+    from script.deploy.websocket_client_policy import WebsocketClientPolicy
+  File "/home/user/lingbot_competition/RoboTwin/./script/deploy/websocket_client_policy.py", line 8, in <module>
+    from .msgpack_numpy import Packer, unpackb
+  File "/home/user/lingbot_competition/RoboTwin/./script/deploy/msgpack_numpy.py", line 17, in <module>
+    import msgpack
+ModuleNotFoundError: No module named 'msgpack'
+
+================================================================
+  [attempt 3/3] 2026-09-19 09:39:08
+  task=lift_pot  slot=0  gpu=0  port=9330
+================================================================
+============= Config =============
+
+[95mMessy Table:[0m False
+[95mRandom Background:[0m False
+[95mRandom Light:[0m False
+[95mRandom Table Height:[0m 0
+[95mRandom Head Camera Distance:[0m 0
+[94mHead Camera Config:[0m D435, True
+[94mWrist Camera Config:[0m D435, True
+[94mEmbodiment Config:[0m aloha-agilex
+
+==================================
+Traceback (most recent call last):
+  File "/home/user/lingbot_competition/RoboTwin/script/eval_policy_client_lingbotvla.py", line 437, in <module>
+    main(usr_args)
+  File "/home/user/lingbot_competition/RoboTwin/script/eval_policy_client_lingbotvla.py", line 175, in main
+    from script.deploy.websocket_client_policy import WebsocketClientPolicy
+  File "/home/user/lingbot_competition/RoboTwin/./script/deploy/websocket_client_policy.py", line 8, in <module>
+    from .msgpack_numpy import Packer, unpackb
+  File "/home/user/lingbot_competition/RoboTwin/./script/deploy/msgpack_numpy.py", line 17, in <module>
+    import msgpack
+ModuleNotFoundError: No module named 'msgpack'

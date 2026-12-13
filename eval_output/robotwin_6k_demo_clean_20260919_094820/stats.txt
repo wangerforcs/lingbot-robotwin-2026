@@ -1,0 +1,19 @@
+============================================
+  Eval Result Stats
+  Time: 2026-09-19 11:12:40
+  Model: robotwin_6k
+  Model path: /home/user/lingbot_competition/lingbot-vla-v2/output/robotwin/checkpoints/global_step_6000/hf_ckpt
+  Tasks: 1
+  Task Config: demo_clean
+  Inference: 1 GPU x 1/GPU = 1 slots
+  Precision: use_bf16=True, use_fp32=False, use_compile=True
+  Result: 1 done, 0 skipped
+============================================
+
+Task                           Time(s)    Done(100)    Success/Total Rate      
+--------------------------------------------------------------------------------
+lift_pot                       5055       YES          35/100     35.0%     
+--------------------------------------------------------------------------------
+Summary: total 5060s, success 35/100, overall rate 35.0%
+All tasks fully executed 100 episodes
+============================================

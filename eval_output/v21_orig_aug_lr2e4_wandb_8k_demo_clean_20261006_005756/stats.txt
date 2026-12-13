@@ -1,0 +1,20 @@
+============================================
+  Eval Result Stats
+  Time: 2026-10-06 01:21:00
+  Model: v21_orig_aug_lr2e4_wandb_8k
+  Model path: /data/local/lingbot/v21_orig_aug_lr2e4_wandb/checkpoints/global_step_8000/hf_ckpt
+  Tasks: 1
+  Task Config: demo_clean
+  Inference: 1 GPU x 1/GPU = 1 slots
+  Precision: use_bf16=True, use_fp32=False, use_compile=False
+  Result: 0 done, 1 skipped
+  Episodes/task: 30
+============================================
+
+Task                           Time(s)    Done(30)     Success/Total Rate      
+--------------------------------------------------------------------------------
+lift_pot                       20         NO(19/30)    5/19       26.3%     
+--------------------------------------------------------------------------------
+Summary: total 1384s, success 5/19, overall rate 26.3%
+Warning: some tasks did not complete 30 episodes; check logs
+============================================

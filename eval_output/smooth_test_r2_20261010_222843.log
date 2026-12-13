@@ -1,0 +1,17 @@
+[2026-10-10 22:28:43] smooth round2: alpha=0.5 horizon=1 run=/home/user/lingbot_competition/eval_output/smoke8k_ema0.5_round2_20261010_222843
+[2026-10-10 22:28:43] tasks: place_can_basket move_can_pot hanging_mug handover_block
+[2026-10-10 22:28:43] server slot 0 port 9390 PID=917802
+[2026-10-10 22:28:43] server slot 1 port 9391 PID=917808
+[2026-10-10 22:28:43] server slot 2 port 9392 PID=917813
+[2026-10-10 22:28:43] server slot 3 port 9393 PID=917820
+[2026-10-10 22:28:43] waiting for servers...
+[2026-10-10 22:29:58] all 4 servers ready
+[2026-10-10 22:29:58]   [launch] place_can_basket -> slot 0 port 9390
+[2026-10-10 22:29:58]   [launch] move_can_pot -> slot 1 port 9391
+[2026-10-10 22:29:58]   [launch] hanging_mug -> slot 2 port 9392
+[2026-10-10 22:29:58]   [launch] handover_block -> slot 3 port 9393
+[2026-10-11 01:39:39]   [done] place_can_basket: 0.13
+[2026-10-11 01:39:39]   [done] move_can_pot: 0.11
+[2026-10-11 01:39:39]   [done] hanging_mug: 0.17
+[2026-10-11 01:39:39]   [done] handover_block: 0.18
+[2026-10-11 01:39:39] smooth round2 finished

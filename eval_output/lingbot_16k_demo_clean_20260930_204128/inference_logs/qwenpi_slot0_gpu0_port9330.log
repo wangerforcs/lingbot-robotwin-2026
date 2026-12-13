@@ -1,0 +1,1508 @@
+Overwriting feature type 'VideoFrame' (VideoFrame -> VideoFrame)
+[INFO][lingbotvla.models.vla.lingbot_vla.qwen3vl_in_vla:114] 09/30/2026 20:41:34 >> apply Qwen3-VL Lingbot patch
+You are attempting to use Flash Attention 2 without specifying a torch dtype. This might lead to unexpected behaviour
+loading model from: /data/local/lingbot/checkpoints/global_step_16000/hf_ckpt
+✅ Merged Qwen3-VL text: hidden_size = 2560
+✅ Merged Qwen3-VL text: hidden_act = silu
+✅ Merged Qwen3-VL text: rms_norm_eps = 1e-06
+✅ Merged Qwen3-VL text: num_key_value_heads = 8
+✅ Merged Qwen3-VL text: rope_theta = 5000000
+✅ Merged Qwen3-VL text: intermediate_size = 9728
+✅ Merged Qwen3-VL text: num_attention_heads = 32
+✅ Merged Qwen3-VL text: num_hidden_layers = 36
+✅ Merged Qwen3-VL text: tie_word_embeddings = True
+✅ Merged Qwen3-VL text: vocab_size = 151936
+✅ Merged Qwen3-VL text: max_position_embeddings = 262144
+Initializing model ... 
+=====Action Expert V2 init 36 Layers, hidden=768, q_heads=32, kv_heads=8, head_dim=128.=====
+=====Using Eager Attn=====
+  0%|          | 0/3 [00:00<?, ?it/s] 33%|███▎      | 1/3 [00:00<00:01,  1.20it/s] 67%|██████▋   | 2/3 [00:02<00:01,  1.06s/it]100%|██████████| 3/3 [00:02<00:00,  1.54it/s]100%|██████████| 3/3 [00:02<00:00,  1.36it/s]
+/home/user/lingbot_competition/lingbot-vla-v2/deploy/lingbot_vla_v2_policy.py:372: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:203.)
+  image = torch.as_tensor(observation[image_feature]).permute(2, 0, 1).contiguous()
+Model initialized ... 
+Denoise 10 steps
+sample_actions batch=1 cost 31.103158950805664 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4854869842529297 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2857475280761719 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31067824363708496 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28409719467163086 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2915809154510498 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5937280654907227 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5851283073425293 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39159440994262695 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5752007961273193 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2834513187408447 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5520498752593994 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3755040168762207 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3921325206756592 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4221174716949463 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.36736559867858887 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3567163944244385 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4017455577850342 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6056957244873047 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.288055419921875 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34677910804748535 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.43981242179870605 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7943427562713623 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.45338010787963867 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7926709651947021 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.0431172847747803 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3438856601715088 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3287985324859619 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3171539306640625 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3576080799102783 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31150364875793457 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28264570236206055 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4228177070617676 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3700735569000244 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7884454727172852 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39963769912719727 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22308874130249023 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.21925878524780273 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22358274459838867 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.25136280059814453 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4471004009246826 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30184054374694824 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2794005870819092 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.27923059463500977 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33704495429992676 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.955136775970459 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7779364585876465 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34263086318969727 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3810124397277832 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3835313320159912 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5115964412689209 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3248167037963867 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3493983745574951 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3820984363555908 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3188443183898926 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6413507461547852 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41971826553344727 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9557135105133057 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.36710429191589355 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6551003456115723 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30286645889282227 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.26233816146850586 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28354620933532715 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.1411631107330322 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4535682201385498 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.40013861656188965 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.298534631729126 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.36812400817871094 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.45123291015625 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.1307494640350342 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.288562536239624 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31879711151123047 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32834839820861816 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33019495010375977 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9282662868499756 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3183262348175049 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4290280342102051 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3742053508758545 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7484176158905029 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35442161560058594 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3598520755767822 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37314891815185547 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.38340163230895996 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.820214033126831 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4947373867034912 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3473484516143799 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29727864265441895 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3541536331176758 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8221297264099121 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29013681411743164 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.38710904121398926 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5554792881011963 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9491958618164062 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4342665672302246 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28891634941101074 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2933497428894043 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6856822967529297 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37823987007141113 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32396864891052246 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3242909908294678 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3506655693054199 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31583428382873535 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28964900970458984 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3974015712738037 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37305331230163574 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29079461097717285 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4169039726257324 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39247941970825195 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7996141910552979 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8335497379302979 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42043113708496094 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2866520881652832 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4288058280944824 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3752422332763672 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6736085414886475 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8079264163970947 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5707113742828369 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3615529537200928 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28764939308166504 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39623355865478516 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3110027313232422 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4033520221710205 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39450955390930176 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2986946105957031 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.46906185150146484 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3208458423614502 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3522059917449951 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28906846046447754 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2890937328338623 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32889342308044434 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41150808334350586 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3731114864349365 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35962867736816406 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8811488151550293 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31432676315307617 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28618812561035156 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29193639755249023 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2963225841522217 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3033020496368408 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.46233057975769043 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8217811584472656 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.309476375579834 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35865330696105957 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3156871795654297 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.2190208435058594 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3691997528076172 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29972362518310547 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9397988319396973 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.24323725700378418 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.26537203788757324 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5401349067687988 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32375550270080566 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41129064559936523 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9802477359771729 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5202410221099854 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32506895065307617 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.841325044631958 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.0100035667419434 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4249141216278076 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3204009532928467 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2700226306915283 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22826457023620605 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.21985626220703125 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3041725158691406 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31670355796813965 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2906341552734375 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3044435977935791 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3069477081298828 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.46822524070739746 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.40931153297424316 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.411956787109375 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7127509117126465 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.25200462341308594 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2667860984802246 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.0950946807861328 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4047985076904297 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2225050926208496 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8004662990570068 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2555806636810303 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7927975654602051 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.44195127487182617 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42899584770202637 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41884899139404297 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8991210460662842 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22068524360656738 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22116994857788086 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4544548988342285 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.44098377227783203 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42945241928100586 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39821314811706543 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41985607147216797 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.48783373832702637 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31406569480895996 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3210182189941406 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2908015251159668 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35132312774658203 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34969258308410645 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3761727809906006 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.447784423828125 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3446168899536133 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6988852024078369 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.24885201454162598 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8924143314361572 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4173431396484375 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3395702838897705 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3491506576538086 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.0083949565887451 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6837844848632812 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29012441635131836 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.324864149093628 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.40261077880859375 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29073119163513184 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3883702754974365 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22531700134277344 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22162199020385742 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2579917907714844 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2209339141845703 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34091663360595703 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9122321605682373 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41481828689575195 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3793160915374756 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41085171699523926 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.36243510246276855 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.49082112312316895 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7390284538269043 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.356020450592041 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.49542856216430664 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37157583236694336 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5681445598602295 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.0199346542358398 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.670722484588623 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4852156639099121 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4000663757324219 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39401865005493164 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2830688953399658 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8024864196777344 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9495246410369873 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.710526704788208 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42756152153015137 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6653778553009033 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3771970272064209 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3798058032989502 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33394408226013184 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3101465702056885 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5330345630645752 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.24490141868591309 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.395153284072876 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41408348083496094 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4543483257293701 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3388783931732178 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.0888519287109375 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3079218864440918 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9633824825286865 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.2445156574249268 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.40796685218811035 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.1007740497589111 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37410426139831543 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4167780876159668 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5540065765380859 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4345111846923828 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.005049705505371 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3154783248901367 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2837090492248535 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2784876823425293 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2771022319793701 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2819793224334717 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2963078022003174 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29445481300354004 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3061952590942383 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2850794792175293 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37767481803894043 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42669034004211426 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35153889656066895 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3257303237915039 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31252479553222656 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.38671135902404785 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3391740322113037 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37202930450439453 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32000279426574707 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5010113716125488 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28047871589660645 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.45899486541748047 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.440305233001709 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4405529499053955 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3266127109527588 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.45223021507263184 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2828211784362793 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3006265163421631 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32357120513916016 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28548550605773926 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28343677520751953 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4636383056640625 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7438817024230957 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7052063941955566 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.282879114151001 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.0338685512542725 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2862105369567871 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.38291001319885254 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31783556938171387 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.44234585762023926 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3114292621612549 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28808093070983887 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3124551773071289 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7529041767120361 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3062872886657715 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4539823532104492 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3915402889251709 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.44708943367004395 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.43834662437438965 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.4113383293151855 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3035087585449219 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5047872066497803 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2524421215057373 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.38454318046569824 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33472490310668945 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2652106285095215 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41945600509643555 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.36470603942871094 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30597853660583496 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28325819969177246 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2988762855529785 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7679729461669922 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.1422615051269531 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3585233688354492 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3265242576599121 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3515627384185791 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.36714935302734375 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39955568313598633 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4501841068267822 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3381052017211914 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28129053115844727 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4018118381500244 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3285562992095947 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5252857208251953 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.40976405143737793 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.40294861793518066 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3838810920715332 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4110579490661621 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29166150093078613 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39101219177246094 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.296633243560791 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31171631813049316 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.43128466606140137 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41523098945617676 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3170051574707031 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3079264163970947 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4488699436187744 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6080093383789062 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2871427536010742 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42502903938293457 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2220914363861084 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4548318386077881 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5031566619873047 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9527404308319092 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7075321674346924 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34957051277160645 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3490760326385498 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28525304794311523 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.44463491439819336 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3299555778503418 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33542466163635254 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3256251811981201 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.497283935546875 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.43103933334350586 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41510009765625 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5698480606079102 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3566019535064697 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.1722378730773926 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.304089069366455 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.40523624420166016 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29421067237854004 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28138279914855957 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2853970527648926 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.389676570892334 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8810286521911621 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3417959213256836 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31354689598083496 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3102107048034668 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3596351146697998 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39608120918273926 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.1101598739624023 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2881598472595215 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34412622451782227 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3576328754425049 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29082536697387695 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.807053804397583 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3476850986480713 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32889580726623535 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29032206535339355 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3510284423828125 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.49736547470092773 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9294989109039307 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.40688419342041016 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3382558822631836 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35824155807495117 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3837459087371826 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33722972869873047 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3094627857208252 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3290419578552246 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2904329299926758 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31055545806884766 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34903764724731445 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3639853000640869 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.43767786026000977 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7725174427032471 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3330206871032715 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7784359455108643 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3485836982727051 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.46680498123168945 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3697938919067383 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33341312408447266 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3103451728820801 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28002333641052246 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42902231216430664 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5815591812133789 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4052894115447998 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37505102157592773 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8959534168243408 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30791163444519043 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.2400519847869873 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3473777770996094 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.36545801162719727 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28402161598205566 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32698917388916016 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2968165874481201 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3133823871612549 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.38158440589904785 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4040191173553467 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33246326446533203 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3845245838165283 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5195319652557373 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4208993911743164 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5534994602203369 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30898213386535645 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3537018299102783 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9103291034698486 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.924025297164917 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.349550724029541 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3237731456756592 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30839109420776367 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.128636360168457 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8491177558898926 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.423846960067749 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8143868446350098 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.289534330368042 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7609550952911377 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37842559814453125 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.43515586853027344 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3959479331970215 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41553306579589844 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35334229469299316 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3391885757446289 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4017040729522705 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34429359436035156 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3738548755645752 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42121124267578125 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3801112174987793 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3453640937805176 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7730269432067871 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.2282366752624512 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3054945468902588 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8161208629608154 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7492122650146484 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5357205867767334 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3762979507446289 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3348052501678467 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3226640224456787 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31615114212036133 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9580025672912598 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3981597423553467 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5327370166778564 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37505197525024414 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4276893138885498 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42848825454711914 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4109489917755127 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3151986598968506 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34065890312194824 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3245556354522705 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.36808323860168457 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4698011875152588 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2874729633331299 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28754448890686035 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4359290599822998 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34869837760925293 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2849116325378418 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9770612716674805 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2823500633239746 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2816030979156494 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5868659019470215 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3160135746002197 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35552024841308594 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31943845748901367 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3661785125732422 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.0355584621429443 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6549739837646484 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4323310852050781 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5200190544128418 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29825830459594727 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35566234588623047 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2761979103088379 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.657559871673584 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.21942877769470215 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.21818041801452637 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31320858001708984 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5054454803466797 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3214232921600342 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2827746868133545 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3445892333984375 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7302098274230957 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6890969276428223 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4618070125579834 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.398348331451416 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3633711338043213 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5513229370117188 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30724453926086426 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2973482608795166 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4296836853027344 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5055606365203857 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30271124839782715 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3091742992401123 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3907346725463867 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35722923278808594 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3893277645111084 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32820773124694824 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2196955680847168 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3537008762359619 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.2938525676727295 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.21906328201293945 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.21752309799194336 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31192779541015625 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7644672393798828 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35451507568359375 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4380204677581787 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5116376876831055 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2841975688934326 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4204990863800049 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7916901111602783 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3468623161315918 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2669203281402588 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2913093566894531 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6038801670074463 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3119473457336426 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2885303497314453 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32804298400878906 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31946420669555664 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35624098777770996 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3604881763458252 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39989161491394043 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4296741485595703 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3422222137451172 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3754136562347412 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.418959379196167 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2887299060821533 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28530287742614746 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2848079204559326 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.936086893081665 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7940499782562256 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4541494846343994 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3645901679992676 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42316699028015137 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2907674312591553 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4217097759246826 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37004685401916504 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.405426025390625 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3238694667816162 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3663973808288574 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4753124713897705 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.40419626235961914 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3253629207611084 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3006265163421631 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29436492919921875 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2874937057495117 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2938077449798584 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28841423988342285 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31270289421081543 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3326852321624756 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8104267120361328 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4550759792327881 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35245633125305176 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2878913879394531 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6458911895751953 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4218454360961914 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3133232593536377 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.732018232345581 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33031177520751953 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8054027557373047 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.49530577659606934 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32450437545776367 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39847874641418457 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34647059440612793 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7862234115600586 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39806509017944336 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42659544944763184 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.290755033493042 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7331843376159668 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4177720546722412 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2789928913116455 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4733424186706543 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3350691795349121 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.36486101150512695 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4044814109802246 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3841733932495117 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.46619343757629395 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3585774898529053 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6657769680023193 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3520982265472412 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3047940731048584 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28573012351989746 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3028378486633301 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3184535503387451 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9878840446472168 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22680377960205078 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22262167930603027 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5618596076965332 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3842651844024658 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.322021484375 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22207236289978027 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.21648168563842773 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3828914165496826 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.2162220478057861 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34682726860046387 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4695281982421875 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3752269744873047 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33776259422302246 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28865551948547363 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28678464889526367 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2845733165740967 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2846791744232178 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2877662181854248 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3882162570953369 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3037376403808594 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34835243225097656 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35840940475463867 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3057987689971924 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.528071403503418 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3307802677154541 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.33446455001831055 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5329234600067139 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.547091007232666 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.43910813331604004 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4107673168182373 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.43605756759643555 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4196739196777344 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.38432979583740234 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3566136360168457 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37213826179504395 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2896714210510254 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.49695467948913574 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4407351016998291 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6664185523986816 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3520040512084961 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3646996021270752 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3457450866699219 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3815600872039795 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28551268577575684 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30887794494628906 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2861654758453369 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.351433277130127 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.37597179412841797 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4295790195465088 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.155454397201538 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35613012313842773 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.24524736404418945 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30837225914001465 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.24013400077819824 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2913682460784912 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7534599304199219 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3010132312774658 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30797243118286133 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6304275989532471 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3265354633331299 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7676441669464111 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7903993129730225 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.34181690216064453 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.35124921798706055 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6813116073608398 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.23608660697937012 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2550170421600342 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.22519969940185547 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2632768154144287 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3080265522003174 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3511788845062256 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.25312209129333496 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4150865077972412 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8532752990722656 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2520751953125 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32760000228881836 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3734405040740967 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31206655502319336 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5245769023895264 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42864203453063965 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.39530301094055176 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.41040897369384766 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28788089752197266 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28653836250305176 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2860994338989258 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3108386993408203 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4697568416595459 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3849670886993408 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42503952980041504 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.2928972244262695 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3764033317565918 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7265522480010986 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.36546850204467773 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8528995513916016 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3220980167388916 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4024999141693115 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4313223361968994 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29953598976135254 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.790311336517334 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6648993492126465 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.42801547050476074 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3962104320526123 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.8621368408203125 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2878608703613281 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2877039909362793 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.28482913970947266 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9020035266876221 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2799975872039795 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.30769801139831543 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2824394702911377 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.31720876693725586 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3495166301727295 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29917454719543457 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5215938091278076 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4455087184906006 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.931330680847168 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6363885402679443 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.9838130474090576 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.2769365310668945 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4549436569213867 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.6866981983184814 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.27761411666870117 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.3262038230895996 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.5589780807495117 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.2198030948638916 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.29346156120300293 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.4075033664703369 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.32070064544677734 s
+Denoise 10 steps
+sample_actions batch=1 cost 1.0743191242218018 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.27683305740356445 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7434475421905518 s
+Denoise 10 steps
+sample_actions batch=1 cost 0.7379269599914551 s

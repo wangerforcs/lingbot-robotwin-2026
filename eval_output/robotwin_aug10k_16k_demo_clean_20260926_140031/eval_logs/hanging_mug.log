@@ -1,0 +1,17 @@
+
+================================================================
+  [attempt 1/3] 2026-09-26 14:04:59
+  task=hanging_mug  slot=0  gpu=0  port=9330
+================================================================
+============= Config =============
+
+[95mMessy Table:[0m False
+[95mRandom Background:[0m False
+[95mRandom Light:[0m False
+[95mRandom Table Height:[0m 0
+[95mRandom Head Camera Distance:[0m 0
+[94mHead Camera Config:[0m D435, True
+[94mWrist Camera Config:[0m D435, True
+[94mEmbodiment Config:[0m aloha-agilex
+
+==================================

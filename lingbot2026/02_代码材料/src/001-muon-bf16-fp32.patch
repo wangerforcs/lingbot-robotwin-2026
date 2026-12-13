@@ -1,0 +1,13 @@
+diff --git a/lingbotvla/optim/muon.py b/lingbotvla/optim/muon.py
+index 2b307c5..fbda810 100644
+--- a/lingbotvla/optim/muon.py
++++ b/lingbotvla/optim/muon.py
+@@ -82,7 +82,7 @@ def batched_newton_schulz(
+     ns_coefficients: Tuple[float, float, float] = DEFAULT_NS_COEFFICIENTS,
+     ns_steps: int = DEFAULT_NS_STEPS,
+     eps: float = EPS,
+-    compute_dtype: torch.dtype = torch.bfloat16,
++    compute_dtype: torch.dtype = torch.float32,
+ ) -> Tensor:
+     """Run quintic Newton-Schulz on each trailing ``[M, K]`` matrix."""
+     if ns_steps >= 100:

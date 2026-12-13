@@ -1,0 +1,2 @@
+[2026-10-10 15:02:21] smooth test: alpha=0.5 horizon=1 port=9390 run=/home/user/lingbot_competition/eval_output/smoke8k_ema0.5_demo_randomized_20261010_150221
+[2026-10-10 15:02:21] server PID=270759 (ROBOTWIN_SMOOTH_ALPHA=0.5)

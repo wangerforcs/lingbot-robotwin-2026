@@ -1,0 +1,36 @@
+============= Config =============
+
+[95mMessy Table:[0m True
+[95mRandom Background:[0m True
+ - Clean Background Rate: 0.02
+[95mRandom Light:[0m True
+ - Crazy Random Light Rate: 0.02
+[95mRandom Table Height:[0m 0.03
+[95mRandom Head Camera Distance:[0m 0
+[94mHead Camera Config:[0m D435, True
+[94mWrist Camera Config:[0m D435, True
+[94mEmbodiment Config:[0m aloha-agilex
+
+==================================
+[34mTask Name: lift_pot[0m
+[34mPolicy Name: ACT[0m
+Warp DeprecationWarning: The symbol `warp.torch.device_from_torch` will soon be removed from the public API. Use `warp.device_from_torch` instead.
+Traceback (most recent call last):
+  File "/home/user/lingbot_competition/RoboTwin/script/eval_policy_client_lingbotvla.py", line 437, in <module>
+    main(usr_args)
+  File "/home/user/lingbot_competition/RoboTwin/script/eval_policy_client_lingbotvla.py", line 178, in main
+    st_seed, suc_num = eval_policy(task_name,
+  File "/home/user/lingbot_competition/RoboTwin/script/eval_policy_client_lingbotvla.py", line 342, in eval_policy
+    ret = model.infer(formatted_observation) #(TASK_ENV, model, observation)
+  File "/home/user/lingbot_competition/RoboTwin/./script/deploy/websocket_client_policy.py", line 56, in infer
+    raise RuntimeError(f"Error in inference server:\n{response}")
+RuntimeError: Error in inference server:
+Traceback (most recent call last):
+  File "/home/user/lingbot_competition/lingbot-vla-v2/deploy/websocket_policy_server.py", line 63, in _handler
+    action = self._policy.infer(obs)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lingbot_competition/lingbot-vla-v2/deploy/lingbot_vla_v2_policy.py", line 532, in infer
+    k: new_chunk[k][:, -H:].contiguous()
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'contiguous'
+
